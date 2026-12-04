@@ -169,6 +169,7 @@ p{margin:0 0 1em}p:last-child{margin-bottom:0}
 .hero-split .wrap{grid-template-columns:1.2fr .8fr}
 @media(max-width:860px){.hero-split .wrap{grid-template-columns:1fr}}
 .hero-split .frame img{aspect-ratio:3/4;object-fit:cover}
+.hero-split .frame img{aspect-ratio:1/1;object-position:57% 50%}
 .hero-logo{--logo-w:210px}
 @media(max-width:900px){.nav-inner{padding-block:14px}}
 .num{font-family:var(--font-display);font-style:italic;font-size:2.4rem;color:var(--accent);line-height:1;display:block;margin-bottom:12px}
