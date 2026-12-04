@@ -134,6 +134,15 @@ p{margin:0 0 1em}p:last-child{margin-bottom:0}
 .sis b{display:block;font-family:var(--font-display);font-weight:var(--head-w);color:var(--head);font-size:1.08rem;letter-spacing:var(--head-ls);text-transform:var(--head-tt)}
 .sis span{display:block;font-size:.92rem;color:var(--ink-soft);margin-top:2px}
 .sis em{display:block;font-style:normal;font-size:.8rem;font-weight:700;color:var(--accent-ink);margin-top:8px}
+.sis a{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:96px;padding-left:96px}
+.sis a::before{content:"";position:absolute;left:16px;top:50%;width:64px;height:64px;transform:translateY(-50%);background:center/contain no-repeat}
+.sis a[href*="olddaufuskiecrabco"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/b360fefff6f281a7.png)}
+.sis a[href*="bloodypointlighthouse"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/538c09a45b9cb06c.png)}
+.sis a[href*="daufuskiefreeportmarina"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/d99857cfc3f18f07.png)}
+.sis a[href*="generalstoredaufuskie"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/a319a16155db4aeb.png)}
+.sis a[href*="silverdewwinery"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/e49949ccbaec663c.png)}
+.sis a[href*="daufuskiebargeservices"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/67c1b76f26ceaa65.png)}
+.sis a[href*="daufuskiecottages"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/41f8074de883f16b.png)}
 .site-footer{background:var(--footer-bg);color:var(--footer-ink);padding:clamp(40px,6vw,64px) 0 28px;font-size:.96rem}
 .site-footer a{color:inherit}
 .family{display:flex;align-items:center;gap:clamp(18px,3vw,36px);flex-wrap:wrap;background:#f4efe6;color:#1b2331;border-radius:18px;padding:clamp(20px,3vw,30px) clamp(20px,3.4vw,38px)}
